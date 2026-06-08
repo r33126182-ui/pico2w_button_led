@@ -1,17 +1,17 @@
 # pico2w_button_led
 
-A simple Raspberry Pi Pico 2 W project.
+Ein einfaches Projekt mit dem Raspberry Pi Pico 2 W.
 
-## What it does
+## Funktion
 
-This project uses a button to control or toggle the onboard LED.
+Mit einem Taster wird die interne LED des Raspberry Pi Pico 2 W ein- und ausgeschaltet.
 
 ## Hardware
 
 - Raspberry Pi Pico 2 W
-- Button connected to a GPIO pin
-- Internal pull-up resistor used in software
+- Taster an einem GPIO-Pin
+- Interner Pull-up-Widerstand im Programm
 
-## Notes
+## Hinweise
 
-This is one of my first embedded systems projects.
+Dies ist eines meiner ersten Projekte im Bereich Embedded Systems.
